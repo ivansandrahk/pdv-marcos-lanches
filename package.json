@@ -1,0 +1,15 @@
+{
+  "name": "pdv-marcos-lanches",
+  "version": "1.0.0",
+  "description": "PDV em Tempo Real + Cardápio QR de Mesa com Tela de Aguarde — Marcos Lanches",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

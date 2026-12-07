@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: pdv-marcos-lanches
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OWNER_EMAIL
+        value: gerente@marcoslanches.com
+      - key: OWNER_PASSWORD
+        value: marcos123
+      - key: STAFF_EMAIL
+        value: balcao@marcoslanches.com
+      - key: STAFF_PASSWORD
+        value: balcao123
